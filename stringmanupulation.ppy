@@ -1,0 +1,3 @@
+str="Abhijit"
+print(str[1:5])
+print(str[-2:-4])
